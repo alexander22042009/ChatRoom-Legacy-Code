@@ -1,0 +1,24 @@
+# Build outputs and IDE files
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Local configuration and database files
+**/appsettings.Local.json
+**/appsettings.*.Local.json
+**/secrets.json
+*.mdf
+*.ldf
+*.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
