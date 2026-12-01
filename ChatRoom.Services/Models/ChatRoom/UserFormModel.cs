@@ -1,8 +1,6 @@
 ﻿using System.Collections.Generic;
 
-using ChatRoom.Data;
-
-namespace ChatRoom.WebApp.Models.ChatRoom
+namespace ChatRoom.Services.Models.ChatRoom
 {
     public class UserFormModel
     {
@@ -10,6 +8,6 @@ namespace ChatRoom.WebApp.Models.ChatRoom
 
         public string RoomName { get; set; }
 
-        public ICollection<ChatUser> Users { get; set; }
+        public ICollection<UserModel> Users { get; set; } = new List<UserModel>();
     }
 }
